@@ -1,0 +1,39 @@
+<!-- 
+  ADD THIS TO: android/app/src/main/AndroidManifest.xml
+  
+  Add these intent filters inside the <activity> tag that has android.intent.action.MAIN
+-->
+
+<!-- Deep link intent filter for email verification -->
+<intent-filter android:autoVerify="true">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    
+    <!-- Custom URL scheme: chronova://verify-email -->
+    <data android:scheme="chronova" />
+    <data android:host="verify-email" />
+</intent-filter>
+
+<!-- Firebase Dynamic Links (Optional - for production) -->
+<intent-filter android:autoVerify="true">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    
+    <!-- Replace with your Firebase Dynamic Link domain -->
+    <data android:scheme="https" />
+    <data android:host="chronova.page.link" />
+</intent-filter>
+
+<!-- Firebase Auth action links -->
+<intent-filter android:autoVerify="true">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    
+    <!-- Replace with your Firebase project ID -->
+    <data android:scheme="https" />
+    <data android:host="chronova-266f1.firebaseapp.com" />
+    <data android:pathPrefix="/__/auth/action" />
+</intent-filter>

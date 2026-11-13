@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "630274338554",
+    "project_id": "chronova-266f1",
+    "storage_bucket": "chronova-266f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630274338554:android:da14a5dc1af21a9ba26343",
+        "android_client_info": {
+          "package_name": "com.amrkha1ed.chronova"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "630274338554-1bm1r3h3imk25rvlag3tfcnfiacrdu5p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.amrkha1ed.chronova",
+            "certificate_hash": "bdc4040284d8d73d41d8ad6389fb510718e4a414"
+          }
+        },
+        {
+          "client_id": "630274338554-bnvvh5l5a5cdmcvjqpb7f97f523o8rq4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfxiTTe4b233B6AYbsK11atPx8MkwacFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "630274338554-bnvvh5l5a5cdmcvjqpb7f97f523o8rq4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "630274338554-vbqdqd7g0rpfl2v36l93292ffkk7jjbb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chronova"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

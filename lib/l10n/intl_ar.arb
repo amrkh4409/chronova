@@ -1,0 +1,614 @@
+{
+  "@@locale": "ar",
+  "onboarding_welcomeTitle": "كرنوفا",
+  "onboarding_welcomeSubtitle": "مرحبًا بك في تطبيق إدارة\nالوقت والراتب",
+  "onboarding_welcomeText": "يساعدك هذا التطبيق على تتبّع ساعات عملك وحساب راتبك بدقة، مع تنظيم الإجازات والوقت الإضافي بسهولة.",
+  "onboarding_welcomeButton": "ابدأ الإعداد",
+
+
+  "onboarding_step1_title": "إعداد ساعات العمل وطريقة السجل",
+  "onboarding_step1_subtitle": "حدد ساعات عملك الأساسية يوميًا، واختر طريقة حساب السجل (أسبوعي أو شهري). إذا اخترت الحساب الأسبوعي، قم بتحديد يوم بداية الأسبوع.",
+  "onboarding_step1_dropdown_workhours_hint": "عدد ساعات العمل",
+  "onboarding_step1_dropdown_workhours_options": "{count} ساعات",
+  "@onboarding_step1_dropdown_workhours_options": {
+    "placeholders": {
+      "count": {
+        "type": "String",
+        "example": "9"
+      }
+    }
+  },
+  "onboarding_step1_dropdown_howCalcHistory_hint": "طريقة حساب السجل",
+  "onboarding_step1_dropdown_howCalcHistory_option1": "اسبوعي",
+  "onboarding_step1_dropdown_howCalcHistory_option2": "شهري",
+  "onboarding_step1_dropdown_weekBeginningDayOptions_hint": "يوم بداية الأسبوع",
+  
+
+  "onboarding_step2_title": "تحديد أيام العطلة",
+  "onboarding_step2_subtitle":  "قم بتحديد يوم العطلة الرسمي الخاص بك\nيمكنك إضافة أكثر من يوم إجازة إذا لزم الأمر. ",
+  "onboarding_step2_dropdown_holiday_hint":  "حدد الأيام",
+
+
+
+  "onboarding_step3_title": "إعداد الأجر الأساسي والإضافي",
+  "onboarding_step3_subtitle": "حدد الأجر الأساسي وأجر الساعة الإضافية، واختر العملة التي ترغب باستخدامها في الحساب.",
+  "onboarding_step3_select_currency": "اختر العملة",
+  "onboarding_step3_dropdown_overtimeRate_hint": "اجر الساعة الإضافية",
+
+  "onboarding_step4_title": "أنت جاهز للبدء",
+  "onboarding_step4_subtitle": "تم إعداد بياناتك بنجاح. يمكنك الآن البدء في استخدام التطبيق لإدارة وقتك وراتبك. يمكنك أيضًا تسجيل الدخول أو إنشاء حساب لمزامنة بياناتك وحفظها.",
+  "onboarding_step4_register_button": "تسجيل الدخول أو إنشاء حساب",
+
+  "home_statistics_title": "احصائيات سريعة عن {period} الحالي",
+  "@home_statistics_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "الاسبوع"
+      }
+    }
+  },
+  "home_records_title": "ايام العمل هذا {period}",
+    "@home_records_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "الاسبوع"
+      }
+    }
+  },
+  "home_statistics_time_card_label1": "الساعات الاساسية",
+  "home_statistics_time_card_label2": "الساعات الأضافية",
+  "home_statistics_time_card_label3": "مجموع عدد الساعات",
+  "home_statistics_salary_card_label": "المرتب المتوقع",
+  "home_statistics_days_card_label": "عدد ايام العمل",
+
+  "timer_screen_timer_title": "عداد العمل",
+  "timer_screen_timer_target_label": "الهدف اليومي",
+  "timer_screen_timer_check_in_label": "وقت الحضور",
+  "timer_screen_timer_check_out_label": "وقت الانصراف",
+  "timer_screen_timer_extra_time_label": "الوقت الإضافي",
+  "timer_screen_fixed_salary": "الأجر اليومي",
+  "timer_screen_total_salary": "الأجر الحالي",
+  "timer_screen_check_in_button": "حضور العمل",
+  "timer_screen_check_out_button": "الانصراف",
+  "timer_screen_pause_button": "استراحة" ,
+  "timer_screen_resume_button": "استئناف العمل",
+  "timer_screen_record_already_exist_dialog_title": "اليوم مسجل بالفعل",
+  "timer_screen_record_already_exist_dialog_content": "هل تريد إعادة تسجيل وقت الحضور واستبدال السجل السابق؟",
+  "timer_screen_record_its_holiday_dialog_title": "اليوم يوم عطلة",
+  "timer_screen_record_its_holiday_dialog_content": "اليوم محدد كإجازة في الإعدادات.\nهل ترغب في بدء العداد رغم ذلك؟",
+
+  "attendanceDays": "عدد أيام الحضور",
+  "absentDays": "عدد أيام الغياب",
+  "holidayDays": "عدد أيام العطلة",
+  "mainHours": "عدد الساعات الأساسية",
+  "extraHours": "عدد الساعات الإضافية",
+  "totalHours": "مجموع الساعات",
+  "totalSalary": "مجموع المرتب",
+  "noRecordForThisDay": "لا يوجد سجل لهذا اليوم",
+
+
+
+  "recordsTitle": "السجلات",
+  "noRecords": "لا توجد سجلات",
+  "loading": "جاري التحميل...",
+  "errorOccurred": "حدث خطأ ما",
+  "deleteRecord": "حذف السجل",
+  "viewDetails": "عرض التفاصيل",
+  "exportOptions": "خيارات تصدير التقرير",
+  "showDailyDetails": "هل ترغب في عرض تفاصيل الحضور اليومية أم الاكتفاء بالملخص؟",
+  "yesShowDetails": "نعم، عرض التفاصيل",
+  "noShowSummary": "لا، عرض الملخص",
+    "exportPdf": "استخراج PDF",
+  "exporting": "جاري التصدير...",
+
+  "bottom_navigation_home": "الرئيسية",
+  "bottom_navigation_timer": "عداد العمل",
+  "bottom_navigation_history": "السجلات",
+  "bottom_navigation_settings": "الاعدادات",
+
+  "saturday": "السبت",
+  "sunday": "الأحد",
+  "monday": "الإثنين",
+  "tuesday": "الثلاثاء",
+  "wednesday": "الأربعاء",
+  "thursday": "الخميس",
+  "friday": "الجمعة",
+
+  "day": "يوم",
+  "the_day": "اليوم",
+  "days": "ايام",
+  "the_days": "الايام",
+
+  "hour": "ساعة",
+  "the_hour": "الساعة",
+
+  "hours": "ساعات",
+  "the_hours": "الساعات",
+
+  "weekly": "اسبوعي",
+  "monthly": "شهري",
+
+  "the_weekly": "الاسبوعي",
+  "the_monthly": "الشهري",
+  
+  "week": "اسبوع",
+  "month": "شهر",
+  
+  "the_week": "الاسبوع",
+  "the_month": "الشهر",
+
+  "wage": "أجر",
+  "the_wage": "الأجر",
+
+  "total": "مجموع",
+  "the_total": "المجموع",
+
+  "check_out": "انصراف",
+  "the_check_out": "الانصراف",
+
+  "check_in": "حضور",
+  "the_check_in": "الحضور",
+
+  "get_started": "ابدأ الآن",
+  "next": "التالي",
+  "previous": "السابق",
+  "confirm": "تأكيد",
+  "replace": "استبدال",
+  "cancel": "الغاء",
+  "dropdown_multi_select": "اختر من القائمة",
+  "start_anyway": "بدء على أي حال",
+
+  "please_fill_all_fields": "يرجى تعبئة جميع الحقول",
+
+
+  "create_account": "انشاء حساب",
+  "login": "تسجيل الدخول",
+  "register": "تسجيل",
+
+  "data_saved_successfully": "تم حفظ البيانات بنجاح",
+  "changes_saved": "تم حفظ التغييرات",
+
+  "time_and_salary": "الوقت والراتب",
+  "salary": "الراتب",
+  "main_salary_per_hour": "الراتب الأساسي بالساعة",
+  "extra_time_salary_per_hour": "راتب الساعة الإضافية",
+  "save": "حفظ",
+  "save_changes": "حفظ التغييرات",
+  "settings_saved_successfully": "تم حفظ الإعدادات بنجاح!",
+  "work_time_settings": "إعدادات وقت العمل",
+  "holidays_settings": "إعدادات أيام العطلة",
+  "salary_settings": "إعدادات الراتب",
+  "extra_time_and_currency": "الوقت الإضافي والعملة",
+
+  "about_app": "عن التطبيق",
+  "app_version": "إصدار التطبيق",
+  "privacy_policy": "سياسة الخصوصية",
+  "terms_of_use": "شروط الاستخدام",
+  "contact_us": "تواصل معنا",
+  "contact_us_description": "نحن نحب أن نسمع منك! إذا كان لديك أي أسئلة أو اقتراحات أو ملاحظات، لا تتردد في التواصل معنا.",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "website": "الموقع الإلكتروني",
+  "social_media": "وسائل التواصل الاجتماعي",
+  "send_email": "إرسال بريد إلكتروني",
+  "call_us": "اتصل بنا",
+  "visit_website": "زيارة الموقع",
+
+  "settings": "الإعدادات",
+  "profile": "الملف الشخصي",
+  "profile_description": "إدارة معلومات ملفك الشخصي",
+  "time_and_salary_description": "إدارة معلومات الوقت والراتب",
+  "notifications": "الإشعارات",
+  "notifications_description": "إدارة إعدادات الإشعارات",
+  "language": "اللغة",
+  "language_description": "تغيير لغة التطبيق",
+  "appearance": "المظهر",
+  "appearance_description": "إدارة السمة والمظهر",
+  "data_management": "إدارة البيانات",
+  "data_management_description": "إدارة المزامنة السحابية والبيانات المخزنة",
+  "about_app_description": "معلومات عن التطبيق",
+
+  "theme_mode": "وضع المظهر",
+  "light_mode": "الوضع الفاتح",
+  "dark_mode": "الوضع الداكن",
+  "system_mode": "استخدام إعدادات النظام",
+  "light_mode_description": "استخدام المظهر الفاتح",
+
+  "onboarding_step1_dropdown_howCalcHistory_option2": "شهري",
+  "onboarding_step1_dropdown_weekBeginningDayOptions_hint": "يوم بداية الأسبوع",
+  
+
+  "onboarding_step2_title": "تحديد أيام العطلة",
+  "onboarding_step2_subtitle":  "قم بتحديد يوم العطلة الرسمي الخاص بك\nيمكنك إضافة أكثر من يوم إجازة إذا لزم الأمر. ",
+  "onboarding_step2_dropdown_holiday_hint":  "حدد الأيام",
+
+
+
+  "onboarding_step3_title": "إعداد الأجر الأساسي والإضافي",
+  "onboarding_step3_subtitle": "حدد الأجر الأساسي وأجر الساعة الإضافية، واختر العملة التي ترغب باستخدامها في الحساب.",
+  "onboarding_step3_select_currency": "اختر العملة",
+  "onboarding_step3_dropdown_overtimeRate_hint": "اجر الساعة الإضافية",
+
+  "onboarding_step4_title": "أنت جاهز للبدء",
+  "onboarding_step4_subtitle": "تم إعداد بياناتك بنجاح. يمكنك الآن البدء في استخدام التطبيق لإدارة وقتك وراتبك. يمكنك أيضًا تسجيل الدخول أو إنشاء حساب لمزامنة بياناتك وحفظها.",
+  "onboarding_step4_register_button": "تسجيل الدخول أو إنشاء حساب",
+
+  "home_statistics_title": "احصائيات سريعة عن {period} الحالي",
+  "@home_statistics_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "الاسبوع"
+      }
+    }
+  },
+  "home_records_title": "ايام العمل هذا {period}",
+    "@home_records_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "الاسبوع"
+      }
+    }
+  },
+  "home_statistics_time_card_label1": "الساعات الاساسية",
+  "home_statistics_time_card_label2": "الساعات الأضافية",
+  "home_statistics_time_card_label3": "مجموع عدد الساعات",
+  "home_statistics_salary_card_label": "المرتب المتوقع",
+  "home_statistics_days_card_label": "عدد ايام العمل",
+
+  "timer_screen_timer_title": "عداد العمل",
+  "timer_screen_timer_target_label": "الهدف اليومي",
+  "timer_screen_timer_check_in_label": "وقت الحضور",
+  "timer_screen_timer_check_out_label": "وقت الانصراف",
+  "timer_screen_timer_extra_time_label": "الوقت الإضافي",
+  "timer_screen_fixed_salary": "الأجر اليومي",
+  "timer_screen_total_salary": "الأجر الحالي",
+  "timer_screen_check_in_button": "حضور العمل",
+  "timer_screen_check_out_button": "الانصراف",
+  "timer_screen_pause_button": "استراحة" ,
+  "timer_screen_resume_button": "استئناف العمل",
+  "timer_screen_record_already_exist_dialog_title": "اليوم مسجل بالفعل",
+  "timer_screen_record_already_exist_dialog_content": "هل تريد إعادة تسجيل وقت الحضور واستبدال السجل السابق؟",
+  "timer_screen_record_its_holiday_dialog_title": "اليوم يوم عطلة",
+  "timer_screen_record_its_holiday_dialog_content": "اليوم محدد كإجازة في الإعدادات.\nهل ترغب في بدء العداد رغم ذلك؟",
+
+  "attendanceDays": "عدد أيام الحضور",
+  "absentDays": "عدد أيام الغياب",
+  "holidayDays": "عدد أيام العطلة",
+  "mainHours": "عدد الساعات الأساسية",
+  "extraHours": "عدد الساعات الإضافية",
+  "totalHours": "مجموع الساعات",
+  "totalSalary": "مجموع المرتب",
+  "noRecordForThisDay": "لا يوجد سجل لهذا اليوم",
+
+
+
+  "recordsTitle": "السجلات",
+  "noRecords": "لا توجد سجلات",
+  "loading": "جاري التحميل...",
+  "errorOccurred": "حدث خطأ ما",
+  "deleteRecord": "حذف السجل",
+  "viewDetails": "عرض التفاصيل",
+  "exportOptions": "خيارات تصدير التقرير",
+  "showDailyDetails": "هل ترغب في عرض تفاصيل الحضور اليومية أم الاكتفاء بالملخص؟",
+  "yesShowDetails": "نعم، عرض التفاصيل",
+  "noShowSummary": "لا، عرض الملخص",
+    "exportPdf": "استخراج PDF",
+  "exporting": "جاري التصدير...",
+
+  "bottom_navigation_home": "الرئيسية",
+  "bottom_navigation_timer": "عداد العمل",
+  "bottom_navigation_history": "السجلات",
+  "bottom_navigation_settings": "الاعدادات",
+
+  "saturday": "السبت",
+  "sunday": "الأحد",
+  "monday": "الإثنين",
+  "tuesday": "الثلاثاء",
+  "wednesday": "الأربعاء",
+  "thursday": "الخميس",
+  "friday": "الجمعة",
+
+  "day": "يوم",
+  "the_day": "اليوم",
+  "days": "ايام",
+  "the_days": "الايام",
+
+  "hour": "ساعة",
+  "the_hour": "الساعة",
+
+  "hours": "ساعات",
+  "the_hours": "الساعات",
+
+  "weekly": "اسبوعي",
+  "monthly": "شهري",
+
+  "the_weekly": "الاسبوعي",
+  "the_monthly": "الشهري",
+  
+  "week": "اسبوع",
+  "month": "شهر",
+  
+  "the_week": "الاسبوع",
+  "the_month": "الشهر",
+
+  "wage": "أجر",
+  "the_wage": "الأجر",
+
+  "total": "مجموع",
+  "the_total": "المجموع",
+
+  "check_out": "انصراف",
+  "the_check_out": "الانصراف",
+
+  "check_in": "حضور",
+  "the_check_in": "الحضور",
+
+  "get_started": "ابدأ الآن",
+  "next": "التالي",
+  "previous": "السابق",
+  "confirm": "تأكيد",
+  "replace": "استبدال",
+  "cancel": "الغاء",
+  "dropdown_multi_select": "اختر من القائمة",
+  "start_anyway": "بدء على أي حال",
+
+  "please_fill_all_fields": "يرجى تعبئة جميع الحقول",
+
+
+  "create_account": "انشاء حساب",
+  "login": "تسجيل الدخول",
+  "register": "تسجيل",
+
+  "data_saved_successfully": "تم حفظ البيانات بنجاح",
+  "changes_saved": "تم حفظ التغييرات",
+
+  "time_and_salary": "الوقت والراتب",
+  "salary": "الراتب",
+  "main_salary_per_hour": "الراتب الأساسي بالساعة",
+  "extra_time_salary_per_hour": "راتب الساعة الإضافية",
+  "save": "حفظ",
+  "save_changes": "حفظ التغييرات",
+  "settings_saved_successfully": "تم حفظ الإعدادات بنجاح!",
+  "work_time_settings": "إعدادات وقت العمل",
+  "holidays_settings": "إعدادات أيام العطلة",
+  "salary_settings": "إعدادات الراتب",
+  "extra_time_and_currency": "الوقت الإضافي والعملة",
+
+  "about_app": "عن التطبيق",
+  "app_version": "إصدار التطبيق",
+  "privacy_policy": "سياسة الخصوصية",
+  "terms_of_use": "شروط الاستخدام",
+  "contact_us": "تواصل معنا",
+  "contact_us_description": "نحن نحب أن نسمع منك! إذا كان لديك أي أسئلة أو اقتراحات أو ملاحظات، لا تتردد في التواصل معنا.",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "website": "الموقع الإلكتروني",
+  "social_media": "وسائل التواصل الاجتماعي",
+  "send_email": "إرسال بريد إلكتروني",
+  "call_us": "اتصل بنا",
+  "visit_website": "زيارة الموقع",
+
+  "settings": "الإعدادات",
+  "profile": "الملف الشخصي",
+  "profile_description": "إدارة معلومات ملفك الشخصي",
+  "time_and_salary_description": "إدارة معلومات الوقت والراتب",
+  "notifications": "الإشعارات",
+  "notifications_description": "إدارة إعدادات الإشعارات",
+  "language": "اللغة",
+  "language_description": "تغيير لغة التطبيق",
+  "appearance": "المظهر",
+  "appearance_description": "إدارة السمة والمظهر",
+  "data_management": "إدارة البيانات",
+  "data_management_description": "إدارة المزامنة السحابية والبيانات المخزنة",
+  "about_app_description": "معلومات عن التطبيق",
+
+  "theme_mode": "وضع المظهر",
+  "light_mode": "الوضع الفاتح",
+  "dark_mode": "الوضع الداكن",
+  "system_mode": "استخدام إعدادات النظام",
+  "light_mode_description": "استخدام المظهر الفاتح",
+  "dark_mode_description": "استخدام المظهر الداكن",
+  "system_mode_description": "متابعة تفضيلات مظهر الجهاز",
+  
+  "notifications_toggle": "الإشعارات",
+  "notifications_toggle_description": "تشغيل أو إيقاف إشعارات التطبيق",
+  
+  "select_language": "اختر اللغة",
+  "arabic": "العربية",
+  "english": "English",
+
+  "auth_sign_in_title": "تسجيل الدخول",
+  "auth_sign_in_welcome": "مرحباً بعودتك!",
+  "auth_sign_in_subtitle": "سجّل دخولك وتابع ساعات شغلك.",
+  "auth_sign_in_email_label": "البريد الإلكتروني",
+  "auth_sign_in_email_hint": "أدخل بريدك الإلكتروني",
+  "auth_sign_in_password_label": "كلمة المرور",
+  "auth_sign_in_password_hint": "أدخل كلمة المرور",
+  "auth_sign_in_forgot_password": "نسيت كلمة المرور؟",
+  "auth_sign_in_button": "تسجيل الدخول",
+  "auth_sign_in_or": "أو",
+  "auth_sign_in_google": "تسجيل الدخول بواسطة جوجل",
+  "auth_sign_in_no_account": "ليس لديك حساب؟ ",
+  "auth_sign_in_sign_up": "إنشاء حساب",
+  "auth_sign_in_success": "تم تسجيل الدخول بنجاح!",
+
+  "auth_sign_up_title": "إنشاء حساب",
+  "auth_sign_up_welcome": "إنشاء حساب جديد",
+  "auth_sign_up_subtitle": "أنشئ حساباً للبدء",
+  "auth_sign_up_full_name_label": "الاسم الكامل",
+  "auth_sign_up_full_name_hint": "أدخل اسمك الكامل",
+  "auth_sign_up_email_label": "البريد الإلكتروني",
+  "auth_sign_up_email_hint": "أدخل بريدك الإلكتروني",
+  "auth_sign_up_password_label": "كلمة المرور",
+  "auth_sign_up_password_hint": "أدخل كلمة المرور",
+  "auth_sign_up_confirm_password_label": "تأكيد كلمة المرور",
+  "auth_sign_up_confirm_password_hint": "أعد إدخال كلمة المرور",
+  "auth_sign_up_button": "إنشاء حساب",
+  "auth_sign_up_or": "أو",
+  "auth_sign_up_google": "التسجيل بواسطة جوجل",
+  "auth_sign_up_have_account": "لديك حساب بالفعل؟ ",
+  "auth_sign_up_sign_in": "تسجيل الدخول",
+  "auth_sign_up_success": "تم إنشاء الحساب بنجاح!",
+
+  "auth_forgot_password_title": "إعادة تعيين كلمة المرور",
+  "auth_forgot_password_heading": "نسيت كلمة المرور؟",
+  "auth_forgot_password_subtitle": "لا تقلق! أدخل بريدك الإلكتروني وسنرسل لك رابط لإعادة تعيين كلمة المرور.",
+  "auth_forgot_password_email_label": "البريد الإلكتروني",
+  "auth_forgot_password_email_hint": "أدخل بريدك الإلكتروني",
+  "auth_forgot_password_button": "إرسال رابط إعادة التعيين",
+  "auth_forgot_password_back": "العودة لتسجيل الدخول",
+  "auth_forgot_password_success": "تم إرسال بريد إعادة تعيين كلمة المرور إلى {email}",
+  "@auth_forgot_password_success": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_forgot_password_info_title": "ماذا سيحدث بعد ذلك؟",
+  "auth_forgot_password_step1": "1. تحقق من بريدك الإلكتروني",
+  "auth_forgot_password_step2": "2. اضغط على رابط إعادة التعيين",
+  "auth_forgot_password_step3": "3. أدخل كلمة المرور الجديدة",
+  "auth_forgot_password_step4": "4. سجل الدخول بكلمة المرور الجديدة",
+  "auth_forgot_password_help": "لم تستلم البريد؟ تحقق من مجلد الرسائل غير المرغوب فيها أو حاول مرة أخرى.",
+
+  "auth_email_verification_title": "تأكيد البريد الإلكتروني",
+  "auth_email_verification_heading": "تأكيد عنوان بريدك الإلكتروني",
+  "auth_email_verification_subtitle": "لقد أرسلنا رابط التأكيد إلى\n{email}",
+  "@auth_email_verification_subtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_email_verification_step1": "1. تحقق من بريدك الإلكتروني",
+  "auth_email_verification_step2": "2. اضغط على رابط التأكيد",
+  "auth_email_verification_step3": "3. ارجع إلى التطبيق",
+  "auth_email_verification_auto_check": "نحن نتحقق تلقائياً من حالة التأكيد كل 3 ثوانٍ",
+  "auth_email_verification_resend": "إعادة إرسال بريد التأكيد",
+  "auth_email_verification_resend_countdown": "إعادة الإرسال خلال {seconds} ث",
+  "@auth_email_verification_resend_countdown": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_email_verification_manual_check": "لقد أكدت بريدي الإلكتروني",
+  "auth_email_verification_sign_out": "تسجيل الخروج",
+  "auth_email_verification_help": "لم تستلم البريد؟ تحقق من مجلد الرسائل غير المرغوب فيها.",
+  "auth_email_verification_sent": "تم إرسال بريد التأكيد! تحقق من بريدك.",
+  "auth_email_verification_success": "تم تأكيد البريد الإلكتروني بنجاح!",
+  "auth_email_verification_checking": "جارٍ التحقق من حالة التأكيد...",
+
+  "auth_change_password_title": "تغيير كلمة المرور",
+  "auth_change_password_heading": "تغيير كلمة المرور",
+  "auth_change_password_subtitle": "أدخل كلمة المرور الحالية واختر واحدة جديدة",
+  "auth_change_password_current_label": "كلمة المرور الحالية",
+  "auth_change_password_current_hint": "أدخل كلمة المرور الحالية",
+  "auth_change_password_new_label": "كلمة المرور الجديدة",
+  "auth_change_password_new_hint": "أدخل كلمة المرور الجديدة",
+  "auth_change_password_confirm_label": "تأكيد كلمة المرور الجديدة",
+  "auth_change_password_confirm_hint": "أعد إدخال كلمة المرور الجديدة",
+  "auth_change_password_button": "تغيير كلمة المرور",
+  "auth_change_password_success": "تم تغيير كلمة المرور بنجاح!",
+  "auth_change_password_tips_title": "نصائح لكلمة المرور",
+  "auth_change_password_tip1": "استخدم 8 أحرف على الأقل",
+  "auth_change_password_tip2": "اخلط بين الأحرف الكبيرة والصغيرة",
+  "auth_change_password_tip3": "أضف أرقاماً ورموزاً",
+  "auth_change_password_tip4": "تجنب الكلمات الشائعة",
+
+  "auth_error_email_required": "البريد الإلكتروني مطلوب",
+  "auth_error_email_invalid": "أدخل بريداً إلكترونياً صحيحاً",
+  "auth_error_password_required": "كلمة المرور مطلوبة",
+  "auth_error_password_weak": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+  "auth_error_passwords_not_match": "كلمات المرور غير متطابقة",
+  "auth_error_full_name_required": "الاسم الكامل مطلوب",
+  "auth_error_full_name_length": "الاسم الكامل يجب أن يحتوي على 2 أحرف على الأقل",
+  "auth_error_current_password_required": "الرجاء إدخال كلمة المرور الحالية",
+  "auth_error_new_password_required": "الرجاء إدخال كلمة مرور جديدة",
+  "auth_error_new_password_weak": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+  "auth_error_new_password_same": "يجب أن تكون كلمة المرور الجديدة مختلفة عن الحالية",
+  "auth_error_confirm_password_required": "الرجاء تأكيد كلمة المرور الجديدة",
+  "auth_error_user_not_found": "المستخدم غير موجود. تحقق من بريدك الإلكتروني وحاول مرة أخرى.",
+  "auth_error_wrong_password": "كلمة مرور غير صحيحة. حاول مرة أخرى.",
+  "auth_error_email_in_use": "هذا البريد الإلكتروني مسجل بالفعل.",
+  "auth_error_weak_password": "كلمة المرور ضعيفة جداً. استخدم كلمة مرور أقوى.",
+  "auth_error_invalid_email": "عنوان بريد إلكتروني غير صحيح.",
+  "auth_error_network": "خطأ في الشبكة. تحقق من اتصالك.",
+  "auth_error_too_many_requests": "محاولات كثيرة جداً. حاول مرة أخرى لاحقاً.",
+  "auth_error_generic": "حدث خطأ. حاول مرة أخرى.",
+  "auth_error_current_password_wrong": "كلمة المرور الحالية غير صحيحة",
+  "auth_error_requires_recent_login": "الرجاء تسجيل الخروج ثم الدخول مرة أخرى قبل تغيير كلمة المرور",
+
+  "logout": "تسجيل الخروج",
+  "logout_confirmation": "هل أنت متأكد من تسجيل الخروج؟",
+  "error": "خطأ",
+  "account_information": "معلومات الحساب",
+  "account_created": "تاريخ إنشاء الحساب",
+  "currency": "العملة",
+  "subscription_status": "حالة الاشتراك",
+  "subscription_expires": "ينتهي الاشتراك في",
+  "actions": "الإجراءات",
+  "edit_profile": "تعديل الملف الشخصي",
+  "change_password": "تغيير كلمة المرور",
+  "email_not_verified": "البريد الإلكتروني غير مؤكد",
+  "profile_updated_successfully": "تم تحديث الملف الشخصي بنجاح!",
+  "tap_to_change_photo": "اضغط لتغيير الصورة",
+  "full_name": "الاسم الكامل",
+  "enter_full_name": "أدخل اسمك الكامل",
+  "please_enter_full_name": "الرجاء إدخال اسمك الكامل",
+  "name_too_short": "يجب أن يحتوي الاسم على حرفين على الأقل",
+  "email_cannot_be_changed": "لا يمكن تغيير عنوان البريد الإلكتروني",
+  "password_changed_successfully": "تم تغيير كلمة المرور بنجاح!",
+  "current_password": "كلمة المرور الحالية",
+  "enter_current_password": "أدخل كلمة المرور الحالية",
+  "please_enter_current_password": "الرجاء إدخال كلمة المرور الحالية",
+  "new_password": "كلمة المرور الجديدة",
+  "enter_new_password": "أدخل كلمة المرور الجديدة",
+  "please_enter_new_password": "الرجاء إدخال كلمة مرور جديدة",
+  "password_must_be_at_least_6_characters": "يجب أن تحتوي كلمة المرور على 6 أحرف على الأقل",
+  "new_password_same_as_current": "يجب أن تكون كلمة المرور الجديدة مختلفة عن الحالية",
+  "confirm_new_password": "تأكيد كلمة المرور الجديدة",
+  "enter_confirm_password": "أعد إدخال كلمة المرور الجديدة",
+  "please_confirm_password": "الرجاء تأكيد كلمة المرور",
+  "passwords_do_not_match": "كلمات المرور غير متطابقة",
+  "password_change_info": "لأسباب أمنية، ستحتاج إلى إدخال كلمة المرور الحالية لإجراء التغييرات.",
+  "current_password_incorrect": "كلمة المرور الحالية غير صحيحة",
+  "password_too_weak": "كلمة المرور ضعيفة جداً. الرجاء استخدام كلمة مرور أقوى.",
+  "please_login_again": "الرجاء تسجيل الخروج ثم الدخول مرة أخرى قبل تغيير كلمة المرور",
+
+  "subscription": "الاشتراك",
+  "subscriptionPurchaseSuccess": "تم شراء الاشتراك بنجاح!",
+  "subscriptionRestoreSuccess": "تم استعادة المشتريات بنجاح!",
+  "subscriptionActive": "الاشتراك المميز نشط",
+  "subscriptionFree": "الخطة المجانية",
+  "expiresOn": "ينتهي في",
+  "daysRemaining": "يوم متبقي",
+  "unlimitedCloudSync": "مزامنة سحابية غير محدودة",
+  "advancedNotifications": "إشعارات متقدمة",
+  "pdfExport": "تصدير PDF",
+  "detailedAnalytics": "تحليلات تفصيلية",
+  "customThemes": "سمات مخصصة",
+  "prioritySupport": "دعم ذو أولوية",
+  "premiumFeatures": "الميزات المميزة",
+  "premiumMonthly": "الاشتراك المميز الشهري",
+  "subscribeToPremium": "الاشتراك في الخطة المميزة",
+  "subscriptionAutoRenew": "يتجدد تلقائياً شهرياً. يمكن الإلغاء في أي وقت.",
+  "restoring": "جاري الاستعادة...",
+  "restorePurchases": "استعادة المشتريات",
+  "manageSubscription": "إدارة الاشتراك",
+  "startDate": "تاريخ البدء",
+  "expiryDate": "تاريخ الانتهاء",
+  "autoRenew": "التجديد التلقائي",
+  "manageSubscriptionNote": "لإلغاء اشتراكك، انتقل إلى متجر Google Play > الاشتراكات",
+  "free": "مجاني",
+  "premium": "مميز"
+
+}
+

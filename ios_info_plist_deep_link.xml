@@ -1,0 +1,33 @@
+<!-- 
+  ADD THIS TO: ios/Runner/Info.plist
+  
+  Add this before the closing </dict> tag
+-->
+
+<!-- Custom URL Scheme -->
+<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLName</key>
+        <string>com.example.chronova</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>chronova</string>
+        </array>
+    </dict>
+</array>
+
+<!-- Firebase Dynamic Links (Optional - for production) -->
+<key>FirebaseDynamicLinksCustomDomains</key>
+<array>
+    <string>https://chronova.page.link</string>
+</array>
+
+<!-- Associated Domains for Universal Links -->
+<key>com.apple.developer.associated-domains</key>
+<array>
+    <string>applinks:chronova.page.link</string>
+    <string>applinks:chronova-app.firebaseapp.com</string>
+</array>

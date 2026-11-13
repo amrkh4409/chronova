@@ -1,0 +1,814 @@
+{
+  "@@locale": "en",
+
+  "onboarding_welcomeTitle": "Chronova",
+  "onboarding_welcomeSubtitle": "Welcome to the Time and Salary Management App",
+  "onboarding_welcomeText": "Easily track your working hours and calculate your salary with precision. Manage vacations and overtime effortlessly—all in one app.",
+  "onboarding_welcomeButton": "Start setup",
+
+
+  "onboarding_step1_title": "Set Working Hours and Log Method",
+  "onboarding_step1_subtitle": "Define your daily working hours and choose the log method (weekly or monthly). If you choose weekly, select the start day of the week.",
+  "onboarding_step1_dropdown_workhours_hint": "Working Hours",
+  "onboarding_step1_dropdown_workhours_options": "{count} Hour",
+  "@onboarding_step1_dropdown_workhours_options": {
+    "placeholders": {
+      "count": {
+        "type": "String",
+        "example": "9"
+      }
+    }
+  },
+  "onboarding_step1_dropdown_howCalcHistory_hint": "Log Method",
+  "onboarding_step1_dropdown_howCalcHistory_option1": "Weekly",
+  "onboarding_step1_dropdown_howCalcHistory_option2": "Monthly",
+  "onboarding_step1_dropdown_weekBeginningDayOptions_hint": "Start Day of the Week",
+  
+
+
+  "onboarding_step2_title": "Determine Holiday Days",
+  "onboarding_step2_subtitle": "Select your official holiday.\nYou can add more than one holiday if necessary.",
+  "onboarding_step2_dropdown_holiday_hint":  "Select Days",
+
+
+  "onboarding_step3_title": "Preparing Basic and Additional Wages",
+  "onboarding_step3_subtitle": "Specify the base wage and overtime wage, and choose the currency you wish to use for calculation.",
+  "onboarding_step3_select_currency": "Select Currency",
+  "onboarding_step3_dropdown_overtimeRate_hint": "Overtime Pay",
+
+
+  "onboarding_step4_title": "You're Ready to Get Started",
+  "onboarding_step4_subtitle": "Your data has been successfully set up. You can now start using the app to manage your time and salary. You can also log in or create an account to sync and save your data.",
+  "onboarding_step4_register_button": "Login or Create an account",
+
+
+    "home_statistics_title": "Quick Statistics For This {period}",
+  "@home_statistics_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Week"
+      }
+    }
+  },
+  "home_records_title": "Working Days This {period}",
+    "@home_records_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Week"
+      }
+    }
+  },
+  "home_statistics_time_card_label1": "Basic Hours",
+  "home_statistics_time_card_label2": "Extra Time Hours",
+  "home_statistics_time_card_label3": "Total Working Hours",
+  "home_statistics_salary_card_label": "Expected Salary",
+  "home_statistics_days_card_label": "Working Days",
+
+"timer_screen_timer_title": "Work Timer",
+"timer_screen_timer_target_label": "Daily Target",
+"timer_screen_timer_check_in_label": "Start Time",
+"timer_screen_timer_check_out_label": "End Time",
+"timer_screen_timer_extra_time_label": "Overtime",
+"timer_screen_fixed_salary": "Daily Wage",
+"timer_screen_total_salary": "Current Wage",
+"timer_screen_check_in_button": "Start Work",
+"timer_screen_check_out_button": "End Work",
+"timer_screen_pause_button": "Take a Break",
+"timer_screen_resume_button": "Resume Work",
+"timer_screen_record_already_exist_dialog_title": "Day Already Recorded",
+"timer_screen_record_already_exist_dialog_content": "Do you want to re-record the check-in time and replace the previous record?",
+"timer_screen_record_its_holiday_dialog_title": "It's a Day Off",
+"timer_screen_record_its_holiday_dialog_content": "This day is marked as a holiday. Do you want to start the timer anyway?",
+
+"recordsTitle": "Records",
+  "noRecords": "No records found",
+  "loading": "Loading...",
+  "errorOccurred": "An error occurred",
+  "deleteRecord": "Delete Record",
+  "viewDetails": "View Details",
+
+  "attendanceDays": "Attendance Days",
+  "absentDays": "Absent Days",
+  "holidayDays": "Leave Days",
+  "mainHours": "Main Work Hours",
+  "extraHours": "Extra Hours",
+  "totalHours": "Total Hours",
+  "totalSalary": "Total Salary",
+  "noRecordForThisDay": "No record for this day",
+
+
+  "exportOptions": "Report Export Options",
+  "showDailyDetails": "Would you like to show daily attendance details or just the summary?",
+  "yesShowDetails": "Yes, show details",
+  "noShowSummary": "No, show summary",
+  "exportPdf": "Export PDF",
+  "exporting": "Exporting...",
+
+  "bottom_navigation_home": "Home",
+  "bottom_navigation_timer": "Timer",
+  "bottom_navigation_history": "History",
+  "bottom_navigation_settings": "Settings",
+
+  "saturday": "Saturday",
+  "sunday": "Sunday",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+
+
+  "day": "Day",
+  "the_day": "The Day",
+  "days": "Days",
+  "the_days": "The Days",
+
+  "hour": "Hour",
+  "the_hour": "The Hour",
+
+  "hours": "Hours",
+  "the_hours": "The Hours",
+
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+
+  "the_weekly": "The Weekly",
+  "the_monthly": "The Monthly",
+  
+  "week": "Week",
+  "month": "Month",
+  
+  "the_week": "The Week",
+  "the_month": "The Month",
+
+  "wage": "Wage",
+  "the_wage": "The Wage",
+
+
+    "total": "Total",
+    "the_total": "The Total",
+
+  "check_out": "Check Out",
+  "the_check_out": "Check Out",
+
+  "check_in": "Check In",
+  "the_check_in": "Check In",
+
+
+  "get_started": "Get Started",
+  "next": "Next",
+  "previous": "Previous",
+  "confirm": "Confirm",
+  "replace": "Replace",
+  "cancel": "Cancel",
+  "dropdown_multi_select": "Select From the List",
+  "start_anyway": "Start Anyway",
+
+  "please_fill_all_fields": "Please fill all fields",
+
+  "create_account": "Create Account",
+  "login": "Login",
+  "register": "Register",
+
+
+  "data_saved_successfully": "Data saved successfully",
+  "changes_saved": "Changes saved",
+
+  "time_and_salary": "Time and Salary",
+  "salary": "Salary",
+  "main_salary_per_hour": "Main Salary Per Hour",
+  "extra_time_salary_per_hour": "Extra Time Salary Per Hour",
+  "save": "Save",
+  "save_changes": "Save Changes",
+  "settings_saved_successfully": "Settings saved successfully!",
+  "work_time_settings": "Work Time Settings",
+  "holidays_settings": "Holidays Settings",
+  "salary_settings": "Salary Settings",
+  "extra_time_and_currency": "Extra Time & Currency",
+
+  "about_app": "About App",
+  "app_version": "App Version",
+  "privacy_policy": "Privacy Policy",
+  "terms_of_use": "Terms of Use",
+  "contact_us": "Contact Us",
+  "contact_us_description": "We'd love to hear from you! If you have any questions, suggestions, or feedback, please don't hesitate to reach out.",
+  "email": "Email",
+  "phone": "Phone",
+  "website": "Website",
+  "social_media": "Social Media",
+  "send_email": "Send Email",
+  "call_us": "Call Us",
+  "visit_website": "Visit Website",
+
+  "settings": "Settings",
+  "profile": "Profile",
+  "profile_description": "Manage your profile information",
+  "time_and_salary_description": "Manage time and salary information",
+  "notifications": "Notifications",
+  "notifications_description": "Manage notification settings",
+  "language": "Language",
+  "language_description": "Change app language",
+  "appearance": "Appearance",
+  "appearance_description": "Manage theme and appearance",
+  "data_management": "Data Management",
+  "data_management_description": "Manage cloud sync and stored data",
+  "about_app_description": "Information about the app",
+
+  "theme_mode": "Theme Mode",
+  "light_mode": "Light Mode",
+  "dark_mode": "Dark Mode",
+  "system_mode": "Use System Settings",
+  "light_mode_description": "Use light theme",
+
+  "onboarding_step2_title": "Determine Holiday Days",
+  "onboarding_step2_subtitle": "Select your official holiday.\nYou can add more than one holiday if necessary.",
+  "onboarding_step2_dropdown_holiday_hint":  "Select Days",
+
+
+  "onboarding_step3_title": "Preparing Basic and Additional Wages",
+  "onboarding_step3_subtitle": "Specify the base wage and overtime wage, and choose the currency you wish to use for calculation.",
+  "onboarding_step3_select_currency": "Select Currency",
+  "onboarding_step3_dropdown_overtimeRate_hint": "Overtime Pay",
+
+
+  "onboarding_step4_title": "You're Ready to Get Started",
+  "onboarding_step4_subtitle": "Your data has been successfully set up. You can now start using the app to manage your time and salary. You can also log in or create an account to sync and save your data.",
+  "onboarding_step4_register_button": "Login or Create an account",
+
+
+    "home_statistics_title": "Quick Statistics For This {period}",
+  "@home_statistics_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Week"
+      }
+    }
+  },
+  "home_records_title": "Working Days This {period}",
+    "@home_records_title": {
+    "placeholders": {
+      "period": {
+        "type": "String",
+        "example": "Week"
+      }
+    }
+  },
+  "home_statistics_time_card_label1": "Basic Hours",
+  "home_statistics_time_card_label2": "Extra Time Hours",
+  "home_statistics_time_card_label3": "Total Working Hours",
+  "home_statistics_salary_card_label": "Expected Salary",
+  "home_statistics_days_card_label": "Working Days",
+
+"timer_screen_timer_title": "Work Timer",
+"timer_screen_timer_target_label": "Daily Target",
+"timer_screen_timer_check_in_label": "Start Time",
+"timer_screen_timer_check_out_label": "End Time",
+"timer_screen_timer_extra_time_label": "Overtime",
+"timer_screen_fixed_salary": "Daily Wage",
+"timer_screen_total_salary": "Current Wage",
+"timer_screen_check_in_button": "Start Work",
+"timer_screen_check_out_button": "End Work",
+"timer_screen_pause_button": "Take a Break",
+"timer_screen_resume_button": "Resume Work",
+"timer_screen_record_already_exist_dialog_title": "Day Already Recorded",
+"timer_screen_record_already_exist_dialog_content": "Do you want to re-record the check-in time and replace the previous record?",
+"timer_screen_record_its_holiday_dialog_title": "It's a Day Off",
+"timer_screen_record_its_holiday_dialog_content": "This day is marked as a holiday. Do you want to start the timer anyway?",
+
+"recordsTitle": "Records",
+  "noRecords": "No records found",
+  "loading": "Loading...",
+  "errorOccurred": "An error occurred",
+  "deleteRecord": "Delete Record",
+  "viewDetails": "View Details",
+
+  "attendanceDays": "Attendance Days",
+  "absentDays": "Absent Days",
+  "holidayDays": "Leave Days",
+  "mainHours": "Main Work Hours",
+  "extraHours": "Extra Hours",
+  "totalHours": "Total Hours",
+  "totalSalary": "Total Salary",
+  "noRecordForThisDay": "No record for this day",
+
+
+  "exportOptions": "Report Export Options",
+  "showDailyDetails": "Would you like to show daily attendance details or just the summary?",
+  "yesShowDetails": "Yes, show details",
+  "noShowSummary": "No, show summary",
+  "exportPdf": "Export PDF",
+  "exporting": "Exporting...",
+
+  "bottom_navigation_home": "Home",
+  "bottom_navigation_timer": "Timer",
+  "bottom_navigation_history": "History",
+  "bottom_navigation_settings": "Settings",
+
+  "saturday": "Saturday",
+  "sunday": "Sunday",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+
+
+  "day": "Day",
+  "the_day": "The Day",
+  "days": "Days",
+  "the_days": "The Days",
+
+  "hour": "Hour",
+  "the_hour": "The Hour",
+
+  "hours": "Hours",
+  "the_hours": "The Hours",
+
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+
+  "the_weekly": "The Weekly",
+  "the_monthly": "The Monthly",
+  
+  "week": "Week",
+  "month": "Month",
+  
+  "the_week": "The Week",
+  "the_month": "The Month",
+
+  "wage": "Wage",
+  "the_wage": "The Wage",
+
+
+    "total": "Total",
+    "the_total": "The Total",
+
+  "check_out": "Check Out",
+  "the_check_out": "Check Out",
+
+  "check_in": "Check In",
+  "the_check_in": "Check In",
+
+
+  "get_started": "Get Started",
+  "next": "Next",
+  "previous": "Previous",
+  "confirm": "Confirm",
+  "replace": "Replace",
+  "cancel": "Cancel",
+  "dropdown_multi_select": "Select From the List",
+  "start_anyway": "Start Anyway",
+
+  "please_fill_all_fields": "Please fill all fields",
+
+  "create_account": "Create Account",
+  "login": "Login",
+  "register": "Register",
+
+
+  "data_saved_successfully": "Data saved successfully",
+  "changes_saved": "Changes saved",
+
+  "time_and_salary": "Time and Salary",
+  "salary": "Salary",
+  "main_salary_per_hour": "Main Salary Per Hour",
+  "extra_time_salary_per_hour": "Extra Time Salary Per Hour",
+  "save": "Save",
+  "save_changes": "Save Changes",
+  "settings_saved_successfully": "Settings saved successfully!",
+  "work_time_settings": "Work Time Settings",
+  "holidays_settings": "Holidays Settings",
+  "salary_settings": "Salary Settings",
+  "extra_time_and_currency": "Extra Time & Currency",
+
+  "about_app": "About App",
+  "app_version": "App Version",
+  "privacy_policy": "Privacy Policy",
+  "terms_of_use": "Terms of Use",
+  "contact_us": "Contact Us",
+  "contact_us_description": "We'd love to hear from you! If you have any questions, suggestions, or feedback, please don't hesitate to reach out.",
+  "email": "Email",
+  "phone": "Phone",
+  "website": "Website",
+  "social_media": "Social Media",
+  "send_email": "Send Email",
+  "call_us": "Call Us",
+  "visit_website": "Visit Website",
+
+  "settings": "Settings",
+  "profile": "Profile",
+  "profile_description": "Manage your profile information",
+  "time_and_salary_description": "Manage time and salary information",
+  "notifications": "Notifications",
+  "notifications_description": "Manage notification settings",
+  "language": "Language",
+  "language_description": "Change app language",
+  "appearance": "Appearance",
+  "appearance_description": "Manage theme and appearance",
+  "data_management": "Data Management",
+  "data_management_description": "Manage cloud sync and stored data",
+  "about_app_description": "Information about the app",
+
+  "theme_mode": "Theme Mode",
+  "light_mode": "Light Mode",
+  "dark_mode": "Dark Mode",
+  "system_mode": "Use System Settings",
+  "light_mode_description": "Use light theme",
+  "dark_mode_description": "Use dark theme",
+  "system_mode_description": "Follow device theme preference",
+  
+  "notifications_toggle": "Notifications",
+  "notifications_toggle_description": "Enable or disable app notifications",
+  
+  "select_language": "Select Language",
+  "arabic": "Arabic",
+  "english": "English",
+
+  "auth_sign_in_title": "Sign In",
+  "auth_sign_in_welcome": "Welcome Back!",
+  "auth_sign_in_subtitle": "Track your work hours effortlessly.",
+  "auth_sign_in_email_label": "Email",
+  "auth_sign_in_email_hint": "Enter your email",
+  "auth_sign_in_password_label": "Password",
+  "auth_sign_in_password_hint": "Enter your password",
+  "auth_sign_in_forgot_password": "Forgot Password?",
+  "auth_sign_in_button": "Sign In",
+  "auth_sign_in_or": "OR",
+  "auth_sign_in_google": "Sign in with Google",
+  "auth_sign_in_no_account": "Don't have an account? ",
+  "auth_sign_in_sign_up": "Sign Up",
+  "auth_sign_in_success": "Signed in successfully!",
+
+  "auth_sign_up_title": "Sign Up",
+  "auth_sign_up_welcome": "Create Account",
+  "auth_sign_up_subtitle": "Sign up to get started",
+  "auth_sign_up_full_name_label": "Full Name",
+  "auth_sign_up_full_name_hint": "Enter your full name",
+  "auth_sign_up_email_label": "Email",
+  "auth_sign_up_email_hint": "Enter your email",
+  "auth_sign_up_password_label": "Password",
+  "auth_sign_up_password_hint": "Enter your password",
+  "auth_sign_up_confirm_password_label": "Confirm Password",
+  "auth_sign_up_confirm_password_hint": "Re-enter your password",
+  "auth_sign_up_button": "Sign Up",
+  "auth_sign_up_or": "OR",
+  "auth_sign_up_google": "Sign up with Google",
+  "auth_sign_up_have_account": "Already have an account? ",
+  "auth_sign_up_sign_in": "Sign In",
+  "auth_sign_up_success": "Account created successfully!",
+
+  "auth_forgot_password_title": "Reset Password",
+  "auth_forgot_password_heading": "Forgot Password?",
+  "auth_forgot_password_subtitle": "No worries! Enter your email address and we'll send you a link to reset your password.",
+  "auth_forgot_password_email_label": "Email Address",
+  "auth_forgot_password_email_hint": "Enter your email",
+  "auth_forgot_password_button": "Send Reset Link",
+  "auth_forgot_password_back": "Back to Sign In",
+  "auth_forgot_password_success": "Password reset email sent to {email}",
+  "@auth_forgot_password_success": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_forgot_password_info_title": "What happens next?",
+  "auth_forgot_password_step1": "1. Check your email inbox",
+  "auth_forgot_password_step2": "2. Click the reset link",
+  "auth_forgot_password_step3": "3. Enter your new password",
+  "auth_forgot_password_step4": "4. Sign in with new password",
+  "auth_forgot_password_help": "Didn't receive the email? Check your spam folder or try again.",
+
+  "auth_email_verification_title": "Verify Your Email",
+  "auth_email_verification_heading": "Verify Your Email Address",
+  "auth_email_verification_subtitle": "We've sent a verification link to\n{email}",
+  "@auth_email_verification_subtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_email_verification_step1": "1. Check your email inbox",
+  "auth_email_verification_step2": "2. Click the verification link",
+  "auth_email_verification_step3": "3. Return to this app",
+  "auth_email_verification_auto_check": "We're automatically checking your verification status every 3 seconds",
+  "auth_email_verification_resend": "Resend Verification Email",
+  "auth_email_verification_resend_countdown": "Resend in {seconds}s",
+  "@auth_email_verification_resend_countdown": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_email_verification_manual_check": "I've Verified My Email",
+  "auth_email_verification_sign_out": "Sign Out",
+  "auth_email_verification_help": "Didn't receive the email? Check your spam folder.",
+  "auth_email_verification_sent": "Verification email sent! Check your inbox.",
+  "auth_email_verification_success": "Email verified successfully!",
+  "auth_email_verification_checking": "Checking verification status...",
+
+  "auth_change_password_title": "Change Password",
+  "auth_change_password_heading": "Change Your Password",
+  "auth_change_password_subtitle": "Enter your current password and choose a new one",
+  "auth_change_password_current_label": "Current Password",
+  "auth_change_password_current_hint": "Enter your current password",
+  "auth_change_password_new_label": "New Password",
+  "auth_change_password_new_hint": "Enter your new password",
+  "auth_change_password_confirm_label": "Confirm New Password",
+  "auth_change_password_confirm_hint": "Re-enter your new password",
+  "auth_change_password_button": "Change Password",
+  "auth_change_password_success": "Password changed successfully!",
+  "auth_change_password_tips_title": "Password Tips",
+  "auth_change_password_tip1": "Use at least 8 characters",
+  "auth_change_password_tip2": "Mix uppercase and lowercase",
+  "auth_change_password_tip3": "Include numbers and symbols",
+  "auth_change_password_tip4": "Avoid common words",
+
+  "auth_error_email_required": "Email is required",
+  "auth_error_email_invalid": "Enter a valid email",
+  "auth_error_password_required": "Password is required",
+  "auth_error_password_weak": "Password must be at least 6 characters",
+  "auth_error_passwords_not_match": "Passwords do not match",
+  "auth_error_full_name_required": "Full name is required",
+  "auth_error_full_name_length": "Full name must be at least 2 characters",
+  "auth_error_current_password_required": "Please enter your current password",
+  "auth_error_new_password_required": "Please enter a new password",
+  "auth_error_new_password_weak": "Password must be at least 6 characters",
+  "auth_error_new_password_same": "New password must be different from current password",
+  "auth_error_confirm_password_required": "Please confirm your new password",
+  "auth_error_user_not_found": "User not found. Please check your email and try again.",
+  "auth_error_wrong_password": "Incorrect password. Please try again.",
+  "auth_error_email_in_use": "This email is already registered.",
+  "check_in": "Check In",
+  "the_check_in": "Check In",
+
+
+  "get_started": "Get Started",
+  "next": "Next",
+  "previous": "Previous",
+  "confirm": "Confirm",
+  "replace": "Replace",
+  "cancel": "Cancel",
+  "dropdown_multi_select": "Select From the List",
+  "start_anyway": "Start Anyway",
+
+  "please_fill_all_fields": "Please fill all fields",
+
+  "create_account": "Create Account",
+  "login": "Login",
+  "register": "Register",
+
+
+  "data_saved_successfully": "Data saved successfully",
+  "changes_saved": "Changes saved",
+
+  "time_and_salary": "Time and Salary",
+  "salary": "Salary",
+  "main_salary_per_hour": "Main Salary Per Hour",
+  "extra_time_salary_per_hour": "Extra Time Per Hour",
+  "save": "Save",
+  "save_changes": "Save Changes",
+  "settings_saved_successfully": "Settings saved successfully!",
+  "work_time_settings": "Work Time Settings",
+  "holidays_settings": "Holidays Settings",
+  "salary_settings": "Salary Settings",
+  "extra_time_and_currency": "Extra Time & Currency",
+
+  "about_app": "About App",
+  "app_version": "App Version",
+  "privacy_policy": "Privacy Policy",
+  "terms_of_use": "Terms of Use",
+  "contact_us": "Contact Us",
+  "contact_us_description": "We'd love to hear from you! If you have any questions, suggestions, or feedback, please don't hesitate to reach out.",
+  "email": "Email",
+  "phone": "Phone",
+  "website": "Website",
+  "social_media": "Social Media",
+  "send_email": "Send Email",
+  "call_us": "Call Us",
+  "visit_website": "Visit Website",
+
+  "settings": "Settings",
+  "profile": "Profile",
+  "profile_description": "Manage your profile information",
+  "time_and_salary_description": "Manage time and salary information",
+  "notifications": "Notifications",
+  "notifications_description": "Manage notification settings",
+  "language": "Language",
+  "language_description": "Change app language",
+  "appearance": "Appearance",
+  "appearance_description": "Manage theme and appearance",
+  "data_management": "Data Management",
+  "data_management_description": "Manage cloud sync and stored data",
+  "about_app_description": "Information about the app",
+
+  "theme_mode": "Theme Mode",
+  "light_mode": "Light Mode",
+  "dark_mode": "Dark Mode",
+  "system_mode": "Use System Settings",
+  "light_mode_description": "Use light theme",
+  "dark_mode_description": "Use dark theme",
+  "system_mode_description": "Follow device theme preference",
+  
+  "notifications_toggle": "Notifications",
+  "notifications_toggle_description": "Enable or disable app notifications",
+  
+  "select_language": "Select Language",
+  "arabic": "Arabic",
+  "english": "English",
+
+  "auth_sign_in_title": "Sign In",
+  "auth_sign_in_welcome": "Welcome Back!",
+  "auth_sign_in_subtitle": "Track your work hours effortlessly.",
+  "auth_sign_in_email_label": "Email",
+  "auth_sign_in_email_hint": "Enter your email",
+  "auth_sign_in_password_label": "Password",
+  "auth_sign_in_password_hint": "Enter your password",
+  "auth_sign_in_forgot_password": "Forgot Password?",
+  "auth_sign_in_button": "Sign In",
+  "auth_sign_in_or": "OR",
+  "auth_sign_in_google": "Sign in with Google",
+  "auth_sign_in_no_account": "Don't have an account? ",
+  "auth_sign_in_sign_up": "Sign Up",
+  "auth_sign_in_success": "Signed in successfully!",
+
+  "auth_sign_up_title": "Sign Up",
+  "auth_sign_up_welcome": "Create Account",
+  "auth_sign_up_subtitle": "Sign up to get started",
+  "auth_sign_up_full_name_label": "Full Name",
+  "auth_sign_up_full_name_hint": "Enter your full name",
+  "auth_sign_up_email_label": "Email",
+  "auth_sign_up_email_hint": "Enter your email",
+  "auth_sign_up_password_label": "Password",
+  "auth_sign_up_password_hint": "Enter your password",
+  "auth_sign_up_confirm_password_label": "Confirm Password",
+  "auth_sign_up_confirm_password_hint": "Re-enter your password",
+  "auth_sign_up_button": "Sign Up",
+  "auth_sign_up_or": "OR",
+  "auth_sign_up_google": "Sign up with Google",
+  "auth_sign_up_have_account": "Already have an account? ",
+  "auth_sign_up_sign_in": "Sign In",
+  "auth_sign_up_success": "Account created successfully!",
+
+  "auth_forgot_password_title": "Reset Password",
+  "auth_forgot_password_heading": "Forgot Password?",
+  "auth_forgot_password_subtitle": "No worries! Enter your email address and we'll send you a link to reset your password.",
+  "auth_forgot_password_email_label": "Email Address",
+  "auth_forgot_password_email_hint": "Enter your email",
+  "auth_forgot_password_button": "Send Reset Link",
+  "auth_forgot_password_back": "Back to Sign In",
+  "auth_forgot_password_success": "Password reset email sent to {email}",
+  "@auth_forgot_password_success": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_forgot_password_info_title": "What happens next?",
+  "auth_forgot_password_step1": "1. Check your email inbox",
+  "auth_forgot_password_step2": "2. Click the reset link",
+  "auth_forgot_password_step3": "3. Enter your new password",
+  "auth_forgot_password_step4": "4. Sign in with new password",
+  "auth_forgot_password_help": "Didn't receive the email? Check your spam folder or try again.",
+
+  "auth_email_verification_title": "Verify Your Email",
+  "auth_email_verification_heading": "Verify Your Email Address",
+  "auth_email_verification_subtitle": "We've sent a verification link to\n{email}",
+  "@auth_email_verification_subtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "auth_email_verification_step1": "1. Check your email inbox",
+  "auth_email_verification_step2": "2. Click the verification link",
+  "auth_email_verification_step3": "3. Return to this app",
+  "auth_email_verification_auto_check": "We're automatically checking your verification status every 3 seconds",
+  "auth_email_verification_resend": "Resend Verification Email",
+  "auth_email_verification_resend_countdown": "Resend in {seconds}s",
+  "@auth_email_verification_resend_countdown": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_email_verification_manual_check": "I've Verified My Email",
+  "auth_email_verification_sign_out": "Sign Out",
+  "auth_email_verification_help": "Didn't receive the email? Check your spam folder.",
+  "auth_email_verification_sent": "Verification email sent! Check your inbox.",
+  "auth_email_verification_success": "Email verified successfully!",
+  "auth_email_verification_checking": "Checking verification status...",
+
+  "auth_change_password_title": "Change Password",
+  "auth_change_password_heading": "Change Your Password",
+  "auth_change_password_subtitle": "Enter your current password and choose a new one",
+  "auth_change_password_current_label": "Current Password",
+  "auth_change_password_current_hint": "Enter your current password",
+  "auth_change_password_new_label": "New Password",
+  "auth_change_password_new_hint": "Enter your new password",
+  "auth_change_password_confirm_label": "Confirm New Password",
+  "auth_change_password_confirm_hint": "Re-enter your new password",
+  "auth_change_password_button": "Change Password",
+  "auth_change_password_success": "Password changed successfully!",
+  "auth_change_password_tips_title": "Password Tips",
+  "auth_change_password_tip1": "Use at least 8 characters",
+  "auth_change_password_tip2": "Mix uppercase and lowercase",
+  "auth_change_password_tip3": "Include numbers and symbols",
+  "auth_change_password_tip4": "Avoid common words",
+
+  "auth_error_email_required": "Email is required",
+  "auth_error_email_invalid": "Enter a valid email",
+  "auth_error_password_required": "Password is required",
+  "auth_error_password_weak": "Password must be at least 6 characters",
+  "auth_error_passwords_not_match": "Passwords do not match",
+  "auth_error_full_name_required": "Full name is required",
+  "auth_error_full_name_length": "Full name must be at least 2 characters",
+  "auth_error_current_password_required": "Please enter your current password",
+  "auth_error_new_password_required": "Please enter a new password",
+  "auth_error_new_password_weak": "Password must be at least 6 characters",
+  "auth_error_new_password_same": "New password must be different from current password",
+  "auth_error_confirm_password_required": "Please confirm your new password",
+  "auth_error_user_not_found": "User not found. Please check your email and try again.",
+  "auth_error_wrong_password": "Incorrect password. Please try again.",
+  "auth_error_email_in_use": "This email is already registered.",
+  "auth_error_weak_password": "Password is too weak. Please use a stronger password.",
+  "auth_error_invalid_email": "Invalid email address.",
+  "auth_error_network": "Network error. Please check your connection.",
+  "auth_error_too_many_requests": "Too many attempts. Please try again later.",
+  "auth_error_generic": "An error occurred. Please try again.",
+  "auth_error_current_password_wrong": "Current password is incorrect",
+  "auth_error_requires_recent_login": "Please sign out and sign in again before changing password",
+
+  "logout": "Logout",
+  "logout_confirmation": "Are you sure you want to logout?",
+  "error": "Error",
+  "account_information": "Account Information",
+  "account_created": "Account Created",
+  "currency": "Currency",
+  "subscription_status": "Subscription Status",
+  "subscription_expires": "Subscription Expires",
+  "actions": "Actions",
+  "edit_profile": "Edit Profile",
+  "change_password": "Change Password",
+  "email_not_verified": "Email Not Verified",
+  "profile_updated_successfully": "Profile updated successfully!",
+  "tap_to_change_photo": "Tap to change photo",
+  "full_name": "Full Name",
+  "enter_full_name": "Enter your full name",
+  "please_enter_full_name": "Please enter your full name",
+  "name_too_short": "Name must be at least 2 characters",
+  "email_cannot_be_changed": "Email address cannot be changed",
+  "password_changed_successfully": "Password changed successfully!",
+  "current_password": "Current Password",
+  "enter_current_password": "Enter your current password",
+  "please_enter_current_password": "Please enter your current password",
+  "new_password": "New Password",
+  "enter_new_password": "Enter your new password",
+  "please_enter_new_password": "Please enter a new password",
+  "password_must_be_at_least_6_characters": "Password must be at least 6 characters",
+  "new_password_same_as_current": "New password must be different from current password",
+  "confirm_new_password": "Confirm New Password",
+  "enter_confirm_password": "Re-enter your new password",
+  "please_confirm_password": "Please confirm your password",
+  "passwords_do_not_match": "Passwords do not match",
+  "password_change_info": "For security, you'll need to enter your current password to make changes.",
+  "current_password_incorrect": "Current password is incorrect",
+  "password_too_weak": "Password is too weak. Please use a stronger password.",
+  "please_login_again": "Please sign out and sign in again before changing password",
+
+  "subscription": "Subscription",
+  "subscriptionPurchaseSuccess": "Subscription purchased successfully!",
+  "subscriptionRestoreSuccess": "Purchases restored successfully!",
+  "subscriptionActive": "Premium Active",
+  "subscriptionFree": "Free Plan",
+  "expiresOn": "Expires on",
+  "daysRemaining": "days remaining",
+  "unlimitedCloudSync": "Unlimited Cloud Sync",
+  "advancedNotifications": "Advanced Notifications",
+  "pdfExport": "PDF Export",
+  "detailedAnalytics": "Detailed Analytics",
+  "customThemes": "Custom Themes",
+  "prioritySupport": "Priority Support",
+  "premiumFeatures": "Premium Features",
+  "premiumMonthly": "Premium Monthly",
+  "subscribeToPremium": "Subscribe to Premium",
+  "subscriptionAutoRenew": "Auto-renews monthly. Cancel anytime.",
+  "restoring": "Restoring...",
+  "restorePurchases": "Restore Purchases",
+  "manageSubscription": "Manage Subscription",
+  "startDate": "Start Date",
+  "expiryDate": "Expiry Date",
+  "autoRenew": "Auto Renew",
+  "manageSubscriptionNote": "To cancel your subscription, go to Google Play Store > Subscriptions",
+  "free": "Free",
+  "premium": "Premium"
+
+}

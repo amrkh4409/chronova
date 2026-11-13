@@ -1,0 +1,26 @@
+Alias name: amrkha1ed
+Creation date: ??þ/??þ/????
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[?]:
+Owner: CN=AdminOS, OU=Development, O=Chronova, L=City, ST=State, C=US
+Issuer: CN=AdminOS, OU=Development, O=Chronova, L=City, ST=State, C=US
+Serial number: e982f5908b7d27a7
+Valid from: Thu Dec 18 23:01:10 EET 2025 until: Tue May 06 00:01:10 EEST 2053
+Certificate fingerprints:
+	 SHA1: BD:C4:04:02:84:D8:D7:3D:41:D8:AD:63:89:FB:51:07:18:E4:A4:14
+	 SHA256: 8D:08:23:AE:A3:D4:57:B0:93:E2:DE:A9:54:C0:EC:BD:D7:F2:90:34:09:BA:2F:8C:89:D4:C9:A4:A1:A4:DA:A0
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: ????-bit RSA key
+Version: ?
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: E8 75 81 BC A0 9A A2 62   DA 53 82 8E 9F D1 60 F9  .u.....b.S....`.
+0010: E0 C4 1F 2D                                        ...-
+]
+]
+
